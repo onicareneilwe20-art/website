@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkers · Services</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { background:#f8f9fa; color:#2d2d2d; line-height:1.5; }
+    .container { max-width:1280px; margin:0 auto; padding:0 20px; }
+    header { background:#1e1e1e; color:white; padding:16px 0; border-bottom:3px solid #6b8c5c; position:sticky; top:0; z-index:100; }
+    .header-flex { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    .logo-area { display:flex; align-items:center; gap:8px; }
+    .logo-icon { font-size:28px; color:#8cb87a; }
+    .logo-text { font-size:24px; font-weight:700; letter-spacing:-0.5px; color:white; }
+    .logo-text span { color:#aad19a; }
+    .nav-menu { display:flex; gap:20px; flex-wrap:wrap; }
+    .nav-menu a { color:#f0f0f0; text-decoration:none; font-weight:600; font-size:15px; padding:6px 0; border-bottom:2px solid transparent; transition:0.2s; }
+    .nav-menu a:hover, .nav-menu a.active { border-bottom-color:#8cb87a; color:white; }
+    .header-icons { display:flex; gap:18px; font-size:18px; color:#e0e0e0; }
+    .header-icons i { cursor:default; }
+    .page { padding:30px 0 50px 0; }
+    .section-title { font-size:1.8rem; font-weight:700; margin:30px 0 18px 0; color:#1e2d1d; }
+    .service-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:24px; margin:24px 0; }
+    .service-card { background:white; padding:28px 16px; border-radius:28px; text-align:center; border:1px solid #e3ede0; }
+    .service-card i { font-size:2.8rem; color:#3f613a; background:#eef6ea; padding:14px; border-radius:60px; margin-bottom:12px; }
+    .footer { background:#1e1e1e; color:#cbd6cf; padding:30px 0 20px 0; margin-top:30px; border-top:3px solid #6b8c5c; }
+    .footer-flex { display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; }
+    .footer a { color:#d4e0d0; text-decoration:none; margin-right:18px; font-size:0.95rem; }
+    .footer-social i { font-size:1.6rem; margin-left:12px; color:#b3c9ad; }
+    .footer-copy { text-align:center; margin-top:26px; font-size:0.9rem; border-top:1px solid #333; padding-top:20px; color:#9aaf94; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo-area"><i class="fas fa-shopping-basket logo-icon"></i><div class="logo-text">Checkers<span> •</span></div></div>
+    <div class="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="header-icons"><i class="fas fa-search"></i><i class="fas fa-user-circle"></i><i class="fas fa-shopping-cart"></i></div>
+  </div>
+</header>
+<main>
+  <section class="page">
+    <div class="container">
+      <h2 class="section-title">Checkers Services</h2>
+      <p>Designed to make your life easier.</p>
+      <div class="service-grid">
+        <div class="service-card"><i class="fas fa-truck"></i><h4>Sixty60 Delivery</h4><p>On-demand delivery in 60 min.</p></div>
+        <div class="service-card"><i class="fas fa-hand-holding-heart"></i><h4>Xtra Savings</h4><p>Rewards & exclusive discounts.</p></div>
+        <div class="service-card"><i class="fas fa-store-alt"></i><h4>Click & Collect</h4><p>Order online, pick up in store.</p></div>
+        <div class="service-card"><i class="fas fa-headset"></i><h4>Customer Support</h4><p>Help & FAQs 24/7.</p></div>
+        <div class="service-card"><i class="fas fa-map-pin"></i><h4>Store Locator</h4><p>Find your nearest Checkers.</p></div>
+        <div class="service-card"><i class="fas fa-percent"></i><h4>Digital Promotions</h4><p>Exclusive online deals.</p></div>
+      </div>
+      <div style="background:#dce8d7; padding:20px 24px; border-radius:40px;"><p><i class="fas fa-mobile-alt"></i> Download the Checkers Sixty60 app for faster shopping.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-flex"><div><a href="about.html">About</a> <a href="contact.html">Contact</a> <a href="#">Help</a> <a href="#">Stores</a></div><div class="footer-social"><i class="fab fa-facebook-f"></i><i class="fab fa-instagram"></i><i class="fab fa-twitter"></i><i class="fab fa-youtube"></i></div></div><div class="footer-copy"><span>© 2026 Checkers Holdings Ltd · Student prototype</span></div></div></footer>
+</body>
+</html>

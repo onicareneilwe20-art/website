@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkers · About</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { background:#f8f9fa; color:#2d2d2d; line-height:1.5; }
+    .container { max-width:1280px; margin:0 auto; padding:0 20px; }
+    /* header same as above – copy-paste for each page (in real project use includes) */
+    header { background:#1e1e1e; color:white; padding:16px 0; border-bottom:3px solid #6b8c5c; position:sticky; top:0; z-index:100; }
+    .header-flex { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    .logo-area { display:flex; align-items:center; gap:8px; }
+    .logo-icon { font-size:28px; color:#8cb87a; }
+    .logo-text { font-size:24px; font-weight:700; letter-spacing:-0.5px; color:white; }
+    .logo-text span { color:#aad19a; }
+    .nav-menu { display:flex; gap:20px; flex-wrap:wrap; }
+    .nav-menu a { color:#f0f0f0; text-decoration:none; font-weight:600; font-size:15px; padding:6px 0; border-bottom:2px solid transparent; transition:0.2s; }
+    .nav-menu a:hover, .nav-menu a.active { border-bottom-color:#8cb87a; color:white; }
+    .header-icons { display:flex; gap:18px; font-size:18px; color:#e0e0e0; }
+    .header-icons i { cursor:default; }
+    .page { padding:30px 0 50px 0; }
+    .section-title { font-size:1.8rem; font-weight:700; margin:30px 0 18px 0; color:#1e2d1d; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; margin:20px 0; }
+    .about-card { background:white; padding:30px; border-radius:24px; box-shadow:0 2px 8px rgba(0,0,0,0.02); border:1px solid #e0e8dd; }
+    .about-card h3 { margin-bottom:16px; color:#1c2f1e; }
+    .value-list { list-style:none; margin-top:10px; }
+    .value-list li { padding:6px 0; border-bottom:1px solid #edf3ea; }
+    .footer { background:#1e1e1e; color:#cbd6cf; padding:30px 0 20px 0; margin-top:30px; border-top:3px solid #6b8c5c; }
+    .footer-flex { display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; }
+    .footer a { color:#d4e0d0; text-decoration:none; margin-right:18px; font-size:0.95rem; }
+    .footer-social i { font-size:1.6rem; margin-left:12px; color:#b3c9ad; }
+    .footer-copy { text-align:center; margin-top:26px; font-size:0.9rem; border-top:1px solid #333; padding-top:20px; color:#9aaf94; }
+    @media (max-width:700px) { .about-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo-area"><i class="fas fa-shopping-basket logo-icon"></i><div class="logo-text">Checkers<span> •</span></div></div>
+    <div class="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="header-icons"><i class="fas fa-search"></i><i class="fas fa-user-circle"></i><i class="fas fa-shopping-cart"></i></div>
+  </div>
+</header>
+<main>
+  <section class="page">
+    <div class="container">
+      <h2 style="font-size:2.2rem; margin-bottom:6px;">About Checkers</h2>
+      <p style="color:#2d4a2d; font-size:1.1rem; margin-bottom:24px;">Trusted since 1956 · Part of the Shoprite Group</p>
+      <div class="about-grid">
+        <div class="about-card"><h3><i class="fas fa-store"></i> Our History</h3><p>Checkers opened its first supermarket in 1956 and has grown into a leading retailer across Southern Africa. We offer quality groceries, fresh produce, household essentials, and innovative services like Checkers Sixty60.</p><p style="margin-top:16px;"><strong>Mission:</strong> Provide quality products, exceptional value, and convenient shopping experiences through innovation.</p><p><strong>Vision:</strong> To be the preferred supermarket retailer, delivering the best shopping experience.</p></div>
+        <div class="about-card"><h3><i class="fas fa-leaf"></i> Core Values</h3><ul class="value-list"><li>✔ Customer satisfaction</li><li>✔ Affordability & quality</li><li>✔ Innovation & sustainability</li><li>✔ Community development</li><li>✔ Integrity & trust</li></ul><p style="margin-top:16px;"><strong>Community:</strong> We support local initiatives and sustainable practices.</p></div>
+      </div>
+      <div style="background:#f0f7ed; border-radius:28px; padding:24px; margin-top:16px;"><p style="font-weight:600;">💚 Customer commitment: we’re here to make your shopping easier, faster, and more rewarding.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-flex"><div><a href="about.html">About</a> <a href="contact.html">Contact</a> <a href="#">Help</a> <a href="#">Stores</a></div><div class="footer-social"><i class="fab fa-facebook-f"></i><i class="fab fa-instagram"></i><i class="fab fa-twitter"></i><i class="fab fa-youtube"></i></div></div><div class="footer-copy"><span>© 2026 Checkers Holdings Ltd · Student prototype</span></div></div></footer>
+</body>
+</html>
